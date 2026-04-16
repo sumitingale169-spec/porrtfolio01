@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumit Ingale Portfolio</title>
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                        url('https://images.unsplash.com/photo-1498050108023-c5249f4df085');
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 40px;
+        }
+
+        header p {
+            font-size: 18px;
+            color: #ccc;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .box {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 12px;
+            backdrop-filter: blur(8px);
+        }
+
+        h2 {
+            border-bottom: 1px solid #aaa;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .contact {
+            text-align: center;
+            margin: 30px;
+        }
+
+        .contact a {
+            text-decoration: none;
+            margin: 10px;
+            font-size: 22px;
+            color: white;
+            padding: 12px;
+            border-radius: 50%;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .contact a:hover {
+            transform: scale(1.2);
+        }
+
+        .fa-envelope { background: #e74c3c; }
+        .fa-phone { background: #27ae60; }
+        .fa-github { background: #000; }
+        .fa-linkedin { background: #0077b5; }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: rgba(0,0,0,0.7);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Sumit Ingale</h1>
+    <p>Aspiring Software Developer</p>
+</header>
+
+<div class="container">
+
+    <div class="box">
+        <h2>About Me</h2>
+        <p>
+            I am a passionate developer focused on learning programming and building 
+            modern web applications. I enjoy solving problems and improving my skills.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>Education</h2>
+        <ul>
+            <li>SSC – 70%</li>
+            <li>Diploma – 79.6%</li>
+            <li>MSCIT – 85%</li>
+        </ul>
+    </div>
+
+    <div class="box">
+        <h2>Technical Skills</h2>
+        <ul>
+            <li>C</li>
+            <li>C++</li>
+            <li>Java</li>
+            <li>Python</li>
+            <li>HTML</li>
+        </ul>
+    </div>
+
+    <div class="box">
+        <h2>Currently Learning</h2>
+        <ul>
+            <li>Advanced Python</li>
+            <li>Java Development</li>
+            <li>Web Development</li>
+        </ul>
+    </div>
+
+    <div class="box">
+        <h2>Career Objective</h2>
+        <p>
+            To work in a professional environment where I can use my skills and 
+            grow as a software developer.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>Strengths</h2>
+        <ul>
+            <li>Quick Learner</li>
+            <li>Problem Solver</li>
+            <li>Hardworking</li>
+            <li>Adaptable</li>
+        </ul>
+    </div>
+
+</div>
+
+<div class="contact">
+    <h2>Contact Me</h2>
+    <a href="mailto:sumitingale169@gmail.com"><i class="fa fa-envelope"></i></a>
+    <a href="tel:9422556598"><i class="fa fa-phone"></i></a>
+    <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i></a>
+    <a href="https://linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
+</div>
+
+<footer>
+    <p>© 2026 Sumit Ingale | Portfolio</p>
+</footer>
+
+</body>
+</html>
